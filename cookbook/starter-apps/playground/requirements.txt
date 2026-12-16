@@ -1,4 +1,4 @@
-PyPDF2>=3.0.1
+pypdf>=3.9.0
 educhain>=0.1.29
 langchain-google-genai>=0.0.8
 google-generativeai>=0.3.2

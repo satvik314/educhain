@@ -14,7 +14,7 @@ setup(
         "openai",
         "python-dotenv",
         "reportlab",
-        "PyPDF2",
+        "pypdf>=3.9.0",
         "beautifulsoup4",
         "youtube-transcript-api",
         "requests",
