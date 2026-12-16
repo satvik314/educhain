@@ -18,7 +18,7 @@ Install all required dependencies using [requirements.txt](.\requirements.txt):
 - google-generativeai
 - python-dotenv
 - streamlit
-- PyPDF2
+- pypdf
 - fpdf
 
 ## 🚀 Running Educhain Playground Locally

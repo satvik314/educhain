@@ -1,6 +1,6 @@
 import streamlit as st
 from utils.models import client_model
-from PyPDF2 import PdfReader
+from pypdf import PdfReader
 client = client_model()
 
 st.markdown("<h1 style='text-align: center; color: #6A5ACD;'>📄 Text / PDF / URL to Question Bank </h1>", unsafe_allow_html=True)
